@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="PPLab3/PPLab3.vcxproj" Id="ae30e4bd-999b-4699-b1a0-84731c55240d" />
+</Solution>
